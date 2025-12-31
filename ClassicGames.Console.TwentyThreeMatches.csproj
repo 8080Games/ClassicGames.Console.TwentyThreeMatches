@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ClassicGames.Core\ClassicGames.Console\ClassicGames.Console.csproj" />
+    <ProjectReference Include="..\ClassicGames.Core\ClassicGames.Engine\ClassicGames.Engine.csproj" />
+    <ProjectReference Include="..\ClassicGames.Games\ClassicGames.Games.csproj" />
+  </ItemGroup>
+
+</Project>
